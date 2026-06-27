@@ -1,0 +1,419 @@
+support_ticket_id,support_ticket_desc,generated_summary,generated_response,summary_overall,response_overall,response_policy_accuracy
+1,"I cannot believe the level of service I have received. I have been a loyal ShopNest customer since 2020 and have spent thousands of dollars on this platform. I have recommended ShopNest to everyone I know - my coworkers, my neighbors, my entire book club. I have never once filed a complaint or asked for anything special. I always leave five star reviews and I tip delivery drivers generously. And THIS is how you treat your most loyal customers? I am beyond frustrated. I spent over three hours today trying to reach your support team and not a single person gave me a straight answer. Your chatbot is completely useless, your email support is nonexistent, and your phone line had a 40 minute hold time. I have screenshots of every single interaction. I will be filing a complaint with the Better Business Bureau if this is not resolved by end of day. Anyway. Order SNX-4421 for a Bosch dishwasher. Delivered wrong model. Want replacement.","Issue Type: wrong item  
+Order ID: SNX-4421  
+Product: Bosch dishwasher  
+Customer Request: Want replacement  
+Summary: The customer received the wrong model of a Bosch dishwasher for order SNX-4421 and is requesting a replacement. They have expressed frustration with the service received and are seeking resolution by the end of the day.","Dear Valued Customer,
+
+Thank you for reaching out and sharing your concerns with us. I sincerely apologize for the frustration you have experienced with your recent order and the service you received. Your loyalty means a lot to us, and I understand how disappointing it is to receive the wrong item.
+
+I want to assure you that we are committed to resolving this issue promptly. Since you received the wrong model of the Bosch dishwasher for order SNX-4421, we will arrange for a free replacement. A pickup of the incorrect item will be organized within the next two business days, and we will ensure that your replacement is sent out as quickly as possible.
+
+If you have any further questions or need assistance, please don't hesitate to reach out. Thank you for your patience and understanding as we work to make this right.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+2,"Ord SNX-8902 ACH debit failed at checkout, tried 2x. CC also declined. PayPal unavail for this item. Need NDD before the 15th. Card limit confirmed ok but txn still failing. Pls check PG logs and escalate. Alt PMT: can store credit from prev RMA be applied to this order? ASAP.","Issue Type: payment failure  
+Order ID: SNX-8902  
+Product: Unknown  
+Customer Request: Check payment gateway logs, escalate the issue, and apply store credit from a previous RMA to the order.  
+Summary: The customer is experiencing a payment failure with their order SNX-8902, as both ACH and credit card transactions are declining. They request an urgent check of the payment gateway logs and want to know if store credit from a previous return can be applied to this order to ensure delivery before the 15th.","Dear Customer,
+
+Thank you for reaching out to us regarding the payment issues you're facing with your order SNX-8902. I understand how frustrating it must be to encounter these payment failures, especially with a deadline approaching. 
+
+Unfortunately, I am unable to access the payment gateway logs directly, but I recommend checking with your bank or payment provider to ensure there are no additional holds or issues on their end. Regarding the use of store credit from your previous return, I will need to check the details of your account to confirm its availability for this order. 
+
+Could you please provide me with the reference number of your previous RMA? This will help expedite the process. I'm committed to resolving this for you as quickly as possible so you can receive your order before the 15th.
+
+Thank you for your understanding.
+
+Best regards,  
+ShopNest Support Team",4,4,3
+3,not working. please help.,"Issue Type: other  
+Order ID: Not provided  
+Product: Unknown  
+Customer Request: Assistance with an unspecified issue  
+Summary: The customer is experiencing a problem but has not provided specific details about the issue or the product involved. More information is needed to assist effectively.","Dear Customer,
+
+Thank you for reaching out to us. I understand that you are experiencing an issue, and I'm here to help you resolve it. However, I would need a bit more information regarding the specific problem you are facing and the order details, such as the order ID or product involved, to assist you effectively.
+
+Once I have that information, I will do my best to provide you with the support you need. I appreciate your patience and look forward to your reply.
+
+Best regards,  
+ShopNest Support Team",3,4,3
+4,"Okay so I have genuinely had it with this company. Every single time I place an order something goes wrong. Last month it was a delayed delivery. The month before that it was a damaged product. Before that it was a wrong item sent. I have contacted support so many times I have lost count. Every single time I am told the issue will be resolved within 24 to 48 hours and it never is. I sit and wait and absolutely nothing happens. Then I have to follow up again and I get another sorry for the inconvenience. Sorry does not fix anything. I work full time and I do not have the bandwidth to keep chasing a company for basic service delivery. My colleagues have been telling me to switch platforms and honestly I am starting to think they are right. Order #SNX-9021, KitchenAid stand mixer, payment charged twice for the same order. Need one charge reversed immediately.","Issue Type: payment failure  
+Order ID: SNX-9021  
+Product: KitchenAid stand mixer  
+Customer Request: Reverse one charge  
+Summary: The customer is experiencing a payment failure issue with their order SNX-9021 for a KitchenAid stand mixer, as they have been charged twice. They request an immediate reversal of one charge.","Dear Customer,
+
+Thank you for reaching out to us, and I sincerely apologize for the frustration you've experienced with your recent orders. I understand how disappointing it can be when things don’t go as expected, especially after multiple issues. 
+
+Regarding your request for the reversal of one charge for your order SNX-9021, please be assured that if a payment was deducted but the order is not confirmed, the amount will be automatically reversed within 3 to 5 business days. If you do not see the reversal reflected in your account after this period, please share the transaction reference number so we can investigate this matter further.
+
+We appreciate your patience and understanding, and we are here to assist you in resolving this as quickly as possible. 
+
+Best regards,  
+ShopNest Support Team",5,5,5
+5,refund not received,"Issue Type: refund  
+Order ID: Not provided  
+Product: Unknown  
+Customer Request: Status of refund  
+Summary: The customer is inquiring about a refund that has not been received. Order ID is not provided, making it difficult to track the issue.","Dear Customer,
+
+Thank you for reaching out to us regarding your refund. I understand how concerning it is to not have received it yet, and I apologize for any frustration this may have caused. To assist you further, could you please provide your Order ID or any details related to your purchase? This will help us track the status of your refund more efficiently. 
+
+Once we have that information, we can provide you with an update on your request. Thank you for your patience, and we look forward to resolving this for you.
+
+Best regards,  
+ShopNest Support Team",3,4,3
+6,"Hi. I placed an order for a laptop. It is a Dell. I ordered it last Monday I think or maybe Tuesday. The order number is in my email somewhere - I believe it is SNX-3310 or maybe SNX-3130, I am not completely sure. Delivery came two days later which I thought was great. But when I opened the box the laptop would not turn on at all. I tried charging it for over an hour. Nothing. I tried a different charger I had at home. Still nothing. My roommate who works in IT also took a look and said it sounds like a hardware defect straight out of the box. The outer box also had a small dent on one corner but I am not sure if that is relevant. I want to return it and get a replacement. Or maybe a refund. I am honestly not sure which option makes more sense for me. Can someone advise? Also is there a home pickup option because I do not have easy access to a drop off location.","Issue Type: damaged item  
+Order ID: Not provided  
+Product: Dell laptop  
+Customer Request: Return for replacement or refund, inquire about home pickup option  
+Summary: The customer received a Dell laptop that does not turn on, indicating a possible hardware defect. They are unsure of the exact order ID and are requesting assistance with returning the item for a replacement or refund, as well as information on home pickup options for the return.","Dear Customer,
+
+Thank you for reaching out to us, and I’m truly sorry to hear about the issues you’re experiencing with your Dell laptop. I understand how frustrating it must be to receive a product that doesn’t work as expected, especially when you were looking forward to using it.
+
+To assist you further, we can arrange a free replacement or a full refund for the damaged laptop. Additionally, I can confirm that we offer a home pickup option for returning the item, which will make the process more convenient for you. However, I will need the exact order ID to proceed with your request. If you could check your email for the order confirmation or any related details, that would be very helpful.
+
+Once we have the order ID, we can initiate the pickup process and get this resolved for you as quickly as possible. Thank you for your patience, and I look forward to your response.
+
+Best regards,  
+ShopNest Support Team",3,5,5
+7,ORDER SNX-6612 DELIVERED WRONG ITEM. I ORDERED NIKE RUNNING SHOES SIZE 11 AND THEY SENT SOME RANDOM SANDAL I HAVE NEVER EVEN HEARD OF. THIS IS THE THIRD WRONG ITEM THIS MONTH. I WANT MY SHOES OR A FULL REFUND. ALSO WHY IS THERE NO DIRECT PHONE NUMBER - YOUR CHATBOT IS COMPLETELY USELESS AND I AM DONE WITH IT.,"Issue Type: wrong item  
+Order ID: SNX-6612  
+Product: Nike Running Shoes Size 11  
+Customer Request: Replacement of the correct item or a full refund  
+Summary: The customer received the wrong item, a random sandal instead of the ordered Nike running shoes in size 11. They are requesting either the correct shoes or a full refund. This is the third occurrence of receiving the wrong item this month.","Dear Customer,
+
+Thank you for reaching out to us, and I sincerely apologize for the frustration you've experienced with your recent order. It's completely understandable to be upset, especially after receiving the wrong item multiple times. We strive to provide a seamless shopping experience, and I’m sorry we fell short in this instance.
+
+For order SNX-6612, you are eligible for a free replacement of the correct Nike running shoes size 11 or a full refund. We will arrange for the pickup of the wrong item within the next 2 business days. Once the item is returned and verified, we will process your request promptly.
+
+If you have any further questions or need assistance, please feel free to reply to this email. We appreciate your patience and understanding as we work to resolve this for you.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+8,"Hello, good morning. I hope this message finds you well. I am reaching out today regarding a small matter pertaining to a recent order of mine. I do not wish to be a burden and I fully understand how busy your team must be. I simply wanted to follow up when you have a free moment as I have been waiting for a little while now. I appreciate everything your team does and I am grateful for your time. Warm regards.","Issue Type: delivery delay
+Order ID: Not provided
+Product: Unknown
+Customer Request: Follow up on the status of their order
+Summary: The customer is inquiring about the status of their order due to a delay. They are seeking an update but have not provided an order ID or specific product details.","Good morning,
+
+Thank you for reaching out and for your kind words about our team. I understand how frustrating it can be to wait for your order, and I truly appreciate your patience during this time. However, to assist you better, could you please provide me with your order ID or any specific details about the product you ordered? This will help us check the status and give you an accurate update. 
+
+Once I have that information, I will do my best to expedite the process. Thank you for your understanding, and I look forward to hearing from you soon.
+
+Warm regards,  
+ShopNest Support Team",3,4,3
+9,"hey so my package still hasnt shown up, its been like a week maybe more? the app says delivered but nothing came. checked with my neighbor and they didnt see anything either. pretty annoyed honestly. can someone look into this and either resend or refund me thanks","Issue Type: delivery delay  
+Order ID: Not provided  
+Product: Unknown  
+Customer Request: Investigate delivery issue and either resend or refund  
+Summary: The customer reports that their package has not arrived despite the app indicating it was delivered over a week ago. They have checked with neighbors and request assistance in resolving the issue, either by resending the item or issuing a refund.","Dear Customer,
+
+Thank you for reaching out to us regarding your delivery issue. I completely understand your frustration, and I'm sorry to hear that your package has not arrived despite the app indicating it was delivered over a week ago. 
+
+To assist you further, could you please provide your order ID or any additional details about the product? If your order has indeed been delayed beyond the promised delivery date, you may be eligible for a full refund without returning the item. Once I have your order details, I will investigate this matter further and ensure a prompt resolution.
+
+Thank you for your patience, and I look forward to your reply.
+
+Best regards,  
+ShopNest Support Team",4,4,4
+10,"I want to be very clear about how disappointed I am with this entire experience. Two full weeks. Two weeks and I have received nothing but conflicting information and broken promises. I have called four separate times. Each agent told me something completely different. First it was a warehouse backlog. Then it was a carrier issue. Then I was told my address was incomplete - which is absolutely false because I have received over a dozen previous orders at this exact address without any issue whatsoever. I even emailed a screenshot of my confirmed address and was still told it was incorrect. The level of disorganization here is genuinely shocking. I have already contacted my state's consumer protection office and I am keeping a full record of every interaction. Order SNX-2201, Bose noise cancelling headphones, still not delivered after 14 days. Tracking has been frozen since day three.","Issue Type: delivery delay  
+Order ID: SNX-2201  
+Product: Bose noise cancelling headphones  
+Customer Request: Resolution for the delivery delay  
+Summary: The customer is experiencing a delivery delay for their order of Bose noise cancelling headphones (Order ID: SNX-2201), which has not been delivered after 14 days. They have received conflicting information regarding the status of their order and are seeking a resolution. The tracking information has been stagnant since day three.","Dear Customer,
+
+Thank you for reaching out to us, and I sincerely apologize for the frustration and inconvenience you've experienced with your order SNX-2201 for the Bose noise cancelling headphones. I understand how disappointing it can be to receive conflicting information and to face such a significant delay, especially after two weeks of waiting.
+
+As your order has been delayed beyond 7 days with no resolution, you are eligible for a full refund without needing to return the item. To initiate this process, please confirm if you'd like to proceed with the refund, and I will ensure it is processed promptly.
+
+Once again, I truly apologize for the trouble this has caused, and I appreciate your patience as we work to resolve this matter for you.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+11,"Payment gateway returning a 502 error at checkout. Tried incognito mode, cleared cache, tested on two different browsers, issue persists. My Visa debit card is showing a pre-authorization hold of $89.99 but the order was never confirmed and no order ID was generated. Transaction reference from my bank statement is TXN8821047. Is this a gateway timeout on your end or a merchant-side failure? I need either an order confirmation or the pre-auth hold released within 24 hours otherwise I will dispute the charge with my bank.","Issue Type: payment failure  
+Order ID: Not provided  
+Product: Unknown  
+Customer Request: Release the pre-authorization hold or provide an order confirmation  
+Summary: The customer is experiencing a payment failure with a 502 error at checkout, resulting in a pre-authorization hold of $89.99 without an order confirmation. They request either the release of the hold or confirmation of the order within 24 hours to avoid disputing the charge with their bank.","Dear Customer,
+
+Thank you for reaching out to us and sharing your concerns. I understand how frustrating it can be to encounter payment issues, especially when it affects your ability to place an order. 
+
+Since there is a pre-authorization hold of $89.99 on your Visa debit card without an order confirmation, please allow me to assure you that such holds are automatically reversed within 3 to 5 business days if no order is confirmed. If the reversal does not reflect in that timeframe, please provide me with the transaction reference number (TXN8821047) so we can investigate this further. 
+
+I appreciate your patience and understanding as we work to resolve this matter. If you have any other questions or need further assistance, please don't hesitate to ask.
+
+Best regards,  
+ShopNest Support Team",4,5,5
+12,So I was just browsing the app and added a few things to my cart and then I figured why not just go ahead and order and so I did and I got a confirmation email right away which was great and I was pretty excited and then the next day I checked the app and it said processing and then the day after that it still said processing and now it has been almost five days and it is still just sitting there saying processing and my friend said maybe the item went out of stock but then why did you even let me complete the order and charge my card and also that money is just tied up now and what if I need it for something else and I have ordered from here before with no issues so I really do not know what is different this time,"Issue Type: delivery delay  
+Order ID: Not provided  
+Product: Unknown  
+Customer Request: Inquiry about order status and request for resolution  
+Summary: The customer is experiencing a delay with their order, which has been in ""processing"" status for almost five days. They are concerned about the possibility of the item being out of stock and want clarification on the situation, as their payment has already been processed.","Dear Customer,
+
+Thank you for reaching out to us and sharing your concerns regarding the delay with your order. I understand how frustrating it can be to have your payment processed while the order remains in ""processing"" status, and I apologize for any inconvenience this has caused you.
+
+To assist you better, could you please provide your order ID? This will help us investigate the status of your order more effectively. If your order is indeed delayed beyond the promised delivery date, you may be eligible for compensation as per our Delivery Delay Compensation Policy.
+
+We appreciate your patience and look forward to resolving this matter for you as quickly as possible.
+
+Best regards,  
+ShopNest Support Team",3,4,4
+13,Order SNX-8833 not delivered. Seven days past estimated delivery date. No update in the app. Requesting a full refund.,"Issue Type: delivery delay  
+Order ID: SNX-8833  
+Product: Unknown  
+Customer Request: full refund  
+Summary: The customer reports that their order SNX-8833 has not been delivered and is seven days past the estimated delivery date. They are requesting a full refund due to the lack of updates in the app.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-8833. I understand how frustrating it must be to experience a delay in delivery, especially after the estimated date has passed without any updates. We sincerely apologize for the inconvenience this has caused you.
+
+As your order is now seven days overdue, you are eligible for a full refund without the need to return the item. We will initiate this process for you, and you can expect the refund to be processed within 5 to 7 business days. 
+
+If you have any further questions or need assistance, please feel free to reach out. We appreciate your patience and understanding during this time.
+
+Best regards,  
+ShopNest Support Team",4,5,5
+14,i orderd a lenovo latop order no SNX-441 it arived yestrday but the charjer is mising from the box. i ned the charjer sent asap or i will rtrn the hole thing. pls do smthing quick its for wrk,"Issue Type: wrong item  
+Order ID: SNX-441  
+Product: Lenovo laptop  
+Customer Request: Send the missing charger or arrange a return  
+Summary: The customer received their Lenovo laptop but the charger is missing from the box. They request that the charger be sent as soon as possible, or they will consider returning the entire order. Urgency is high as the laptop is needed for work.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-441. I understand how frustrating it must be to receive your Lenovo laptop without the charger, especially when you need it for work. We sincerely apologize for the oversight.
+
+To resolve this issue, we would like to arrange for the missing charger to be sent to you as quickly as possible. We will initiate the process immediately and ensure that it reaches you without further delay. If you prefer to return the entire order instead, please let us know, and we can assist you with that as well.
+
+Thank you for your patience, and we appreciate your understanding as we work to resolve this matter promptly.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+15,😡😡 WORST EXPERIENCE EVER ordered 10 days ago still NOTHING!! tracking has said out for delivery for THREE days straight 🤦 called support twice zero help agent was rude asked for a supervisor and was told not available 😤 order SNX-7721 OnePlus phone NEED IT NOW or CANCEL and FULL REFUND 💸💸,"Issue Type: delivery delay  
+Order ID: SNX-7721  
+Product: OnePlus phone  
+Customer Request: Need immediate delivery or full refund  
+Summary: The customer is experiencing a delivery delay for their OnePlus phone, which has been marked as out for delivery for three days. They are requesting either immediate delivery or a full refund for their order.","Dear Customer,
+
+Thank you for reaching out and sharing your concerns regarding the delay with your order SNX-7721. I understand how frustrating this situation must be, especially after waiting for so long. Please accept my sincerest apologies for the inconvenience caused and for the unsatisfactory support you experienced.
+
+Since your order has been delayed for more than 7 days, I can process a full refund for you without requiring the return of the item. Please allow us 5 to 7 business days to process the refund back to your original payment method. If you prefer to wait for the delivery, I can also check the status for you, but I understand if you choose the refund option instead.
+
+Please let me know how you would like to proceed, and I'll ensure we take care of it promptly.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+16,"To Whom It May Concern, I am writing this formal communication to bring to your attention a matter of considerable concern regarding a transaction completed on your platform on the 14th of this month. I have been a registered ShopNest customer for several years and have completed numerous transactions without incident. I consider myself a diligent and detail-oriented consumer and have retained all relevant documentation including the original order confirmation, payment receipt, delivery confirmation, and photographic evidence which I am prepared to submit upon request. I have deliberately refrained from posting publicly about this matter as I prefer to resolve disputes through proper channels, though I reserve the right to escalate if necessary. The core issue is this: Order reference SNX-5502 for one LG 22 cubic foot French door refrigerator was delivered on the confirmed date, however upon inspection the unit delivered is a 19 cubic foot model and not the 22 cubic foot model I ordered and paid for. The price difference is approximately $340. I am requesting either an immediate replacement with the correct model or a refund of the price differential.","Issue Type: wrong item  
+Order ID: SNX-5502  
+Product: LG 22 cubic foot French door refrigerator  
+Customer Request: Immediate replacement with the correct model or a refund of the price differential  
+Summary: The customer received a 19 cubic foot refrigerator instead of the ordered 22 cubic foot model. They are requesting either a replacement with the correct model or a refund of the price difference of approximately $340. The order was delivered on the confirmed date.","Dear Valued Customer,
+
+Thank you for reaching out to us regarding your recent order (SNX-5502). We sincerely apologize for the inconvenience you’ve experienced due to receiving the wrong item. We understand how frustrating this situation can be, especially after being a loyal customer for so long.
+
+In accordance with our Wrong Item Policy, you are eligible for a full refund or a replacement of the correct item. We will arrange for the pickup of the incorrect 19 cubic foot refrigerator within the next 2 business days, and once it is verified, we can process your request for either the replacement or the refund of the price difference. Please let us know your preference at your earliest convenience.
+
+Thank you for your patience as we work to resolve this matter promptly.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+17,I already submitted a complaint about this last week. I have a ticket number somewhere but I cannot find it right now. Nobody followed up with me. I am submitting again. Same issue as before. Please look up my account and check the previous case. My order involves the headphones I ordered last month.,"Issue Type: other  
+Order ID: Not provided  
+Product: headphones  
+Customer Request: Follow up on previous complaint regarding the headphones  
+Summary: The customer is resubmitting a complaint about an issue with their headphones, as they have not received any follow-up on their previous ticket. They request that the support team look up their account and check the previous case.","Dear Customer,
+
+Thank you for reaching out to us again regarding your headphones. I understand how frustrating it must be to not have received a follow-up on your previous complaint, and I sincerely apologize for any inconvenience this has caused.
+
+To assist you better, could you please provide me with your order ID or any other details related to your purchase? This will help us look up your account and address the issue more effectively. Your satisfaction is important to us, and we want to ensure that your concerns are resolved promptly.
+
+Thank you for your patience, and I look forward to hearing from you soon.
+
+Best regards,  
+ShopNest Support Team",4,4,3
+18,Your DoorDash driver was over an hour late and my food arrived completely cold. The driver never called or knocked. I want a full refund for the entire order. I ordered a burger combo and two drinks. Extremely disappointed with this service.,"Issue Type: delivery delay  
+Order ID: Not provided  
+Product: burger combo and two drinks  
+Customer Request: full refund for the entire order  
+Summary: The customer experienced a delivery delay as their food arrived over an hour late and was cold. They are requesting a full refund for their order, which included a burger combo and two drinks.","Dear Customer,
+
+Thank you for reaching out to us regarding your recent order. I sincerely apologize for the inconvenience you experienced with your delivery being over an hour late and arriving cold. I understand how disappointing this must have been, and I appreciate your patience.
+
+To assist you further, could you please provide your order ID? This will help us process your request more efficiently. Since your order was significantly delayed, you are eligible for a full refund without the need to return the items. Once we have your order details, we can initiate the refund process, which typically takes 5 to 7 business days to complete.
+
+Thank you for your understanding, and I look forward to resolving this issue for you.
+
+Best regards,  
+ShopNest Support Team",4,5,5
+19,"First I just want to say I genuinely love ShopNest and have been a customer for years. Your app is intuitive, delivery is usually really fast, and the return process has always been seamless. Your support team has been incredibly helpful in the past and I have recommended this platform to pretty much everyone in my neighborhood. That said I do want to flag one issue. Order SNX-1142 for a range hood was placed nine days ago. There has been no delivery and no update whatsoever. Tracking shows it left the warehouse eight days ago and has not moved since. That is all - just hoping someone can look into it.","Issue Type: delivery delay  
+Order ID: SNX-1142  
+Product: range hood  
+Customer Request: investigate delivery status  
+Summary: The customer is experiencing a delivery delay for their order SNX-1142, which is a range hood. The order was placed nine days ago, and tracking indicates it has not moved since leaving the warehouse eight days ago. They are requesting assistance to look into the delivery status.","Hello,
+
+Thank you so much for your kind words and for being a loyal ShopNest customer! We truly appreciate your support and understand how frustrating it can be to experience a delivery delay, especially when you've come to expect timely service from us.
+
+I see that your order SNX-1142 for the range hood has indeed been delayed. Since it has been over 7 days without resolution, you are eligible for a full refund without needing to return the item if you prefer that option. Alternatively, I can assist you in locating the current status of your order. Please let me know how you would like to proceed, and I’ll ensure we get this resolved for you as quickly as possible.
+
+Thank you for your patience, and I look forward to your response.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+20,my order for the blue jacket still hasnt arrived. i think i placed it last tuesday or wednesday. i dont have the order number handy but it was somewhere around $65 or $70 i think. can someone check and let me know what is going on,"Issue Type: delivery delay  
+Order ID: Not provided  
+Product: blue jacket  
+Customer Request: check the status of the order  
+Summary: The customer is inquiring about the status of their order for a blue jacket, which has not yet arrived. They believe they placed the order last Tuesday or Wednesday but do not have the order number available.","Dear Customer,
+
+Thank you for reaching out to us regarding your order for the blue jacket. I understand how frustrating it can be to experience a delay, especially when you’re eagerly waiting for your item. 
+
+Unfortunately, without the order ID, it can be challenging to locate your order in our system. If you can recall any additional details, such as the date you placed the order or the email address used, it would help us assist you better. 
+
+If your order is delayed beyond the promised delivery date by more than 3 days, you may be eligible for a ShopNest voucher of Rs 100. Please rest assured that we are here to help resolve this matter for you as quickly as possible.
+
+Looking forward to your response.
+
+Best regards,  
+ShopNest Support Team",4,4,4
+21,"I work in software so I have a reasonable understanding of how inventory systems work and what happened here is clearly a stock management failure on your end. Your system showed the item as in stock. I placed the order. My card was charged. A confirmation was sent. Then six hours later I received an automated cancellation email citing stock unavailability. If the item was not available your system should not have listed it as in stock - this is basic inventory hygiene. Furthermore the refund has not posted after five business days. Per your own published policy the refund SLA is three to five business days. We are now past that window. Order SNX-0032 cancelled, $249.99 not refunded. Requesting immediate escalation to your billing team.","Issue Type: refund  
+Order ID: SNX-0032  
+Product: Unknown  
+Customer Request: Immediate escalation to the billing team for a refund  
+Summary: The customer is reporting a cancellation of their order due to stock unavailability despite the item being listed as in stock at the time of purchase. They are requesting immediate escalation to the billing team as the refund of $249.99 has not been processed within the stated timeframe of three to five business days.","Dear Customer,
+
+Thank you for reaching out to us and sharing your concerns regarding your recent order, SNX-0032. I completely understand your frustration with the cancellation and the delay in processing your refund. It is indeed disappointing when our systems do not align, and I apologize for any inconvenience this has caused you.
+
+As per our Refund & Return Policy, the refund for your order should have been processed within the stated timeframe of three to five business days. Since we are past that window, I will escalate your request to our billing team immediately to ensure your refund of $249.99 is prioritized. You can expect to see the refund processed to your original payment source shortly.
+
+Thank you for your patience as we resolve this matter. If you have any further questions or need additional assistance, please feel free to reach out.
+
+Warm regards,  
+ShopNest Support Team",4,5,5
+22,hi I ordered a blender order number SNX-6644 and it was delivered yesterday but when I opened the box the glass jar was cracked and there was also a visible dent on the base of the unit and I tried to use it anyway but it is making a really loud grinding noise and honestly I am scared to keep using it in case it breaks further or causes an injury so I want to return it and get a replacement sent but the return window says 10 days and I want to make sure I am still within that window because I really do not want to be stuck with a broken appliance that showed up damaged right out of the box,"Issue Type: damaged item  
+Order ID: SNX-6644  
+Product: blender  
+Customer Request: return and replacement  
+Summary: The customer received a damaged blender with a cracked glass jar and a dented base. They are concerned about using it due to a loud grinding noise and want to ensure they can return it for a replacement within the 10-day return window.","Dear Customer,
+
+Thank you for reaching out to us, and I’m truly sorry to hear about the issues you’ve encountered with your blender. I completely understand your concern regarding the cracked glass jar and the loud grinding noise, and I appreciate you bringing this to our attention.
+
+You are indeed within the 10-day return window, and I can assist you with a return and replacement for the damaged item. We will arrange for a pickup of the blender within the next two business days, and once it has been picked up and verified, your replacement will be processed promptly. 
+
+Please let me know if you need any further assistance or if you have any questions. We are here to help!
+
+Best regards,  
+ShopNest Support Team",5,5,5
+23,SNX-3301. DOA unit. Need RMA issued. Escalate to L2. Already past SLA window.,"Issue Type: damaged item  
+Order ID: SNX-3301  
+Product: Unknown  
+Customer Request: RMA issuance and escalation to L2  
+Summary: The customer reports a dead on arrival (DOA) unit and requests an RMA to be issued. They also ask for the issue to be escalated to Level 2 support, noting that it is already past the SLA window.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-3301. I understand how frustrating it must be to receive a damaged item, and I sincerely apologize for the inconvenience this has caused you. 
+
+As per our policy for damaged items, we are happy to arrange a free replacement for you. A pickup of the damaged unit will be scheduled within the next 2 business days. Once the item is picked up and verified, we will process your replacement immediately. 
+
+I will also ensure that your case is escalated to Level 2 support for further assistance. If you have any additional questions or concerns, please feel free to reach out.
+
+Thank you for your patience, and we appreciate your understanding in this matter.
+
+Best regards,  
+ShopNest Support Team",4,5,5
+24,"You know what I am just going to say it. I have never in my life had to fight this hard just to get something I already paid for. Your app promised two day delivery. It has been eight days. I have screenshots. Your chatbot gave me three completely different delivery dates. Your support email told me to contact the seller. The seller told me to contact ShopNest. You told me to contact the seller. Around and around we go. This is textbook buck-passing and it is completely unacceptable behavior from a company of your size. I have already filed a complaint with the FTC and I have spoken with a consumer rights attorney who confirmed I have grounds to pursue damages for this level of negligence. Do not for a second think I am bluffing. My only ask is simple: Order SNX-8112, Cuisinart coffee maker, either deliver it or refund me $79. That is the whole ask.","Issue Type: delivery delay  
+Order ID: SNX-8112  
+Product: Cuisinart coffee maker  
+Customer Request: Deliver the item or issue a refund  
+Summary: The customer is experiencing a delivery delay for their order SNX-8112, which was supposed to arrive in two days but has taken eight days. They are requesting either the delivery of the Cuisinart coffee maker or a refund of $79.","Dear Customer,
+
+Thank you for reaching out and sharing your concerns regarding the delivery delay of your Cuisinart coffee maker. I completely understand your frustration, and I sincerely apologize for the inconvenience this situation has caused you. 
+
+Given that your order SNX-8112 has exceeded the promised delivery timeframe by more than 7 days, you are eligible for a full refund without the need to return the item. I will initiate the refund process for the amount of $79 immediately, and you can expect it to be processed within 5 to 7 business days.
+
+Once again, I apologize for the hassle you've experienced, and I appreciate your patience. If you have any further questions or concerns, please don't hesitate to reach out.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+25,"Hi, my order has not arrived and it has been almost two weeks. Order number SNX-5591. I ordered a GE chest freezer which I really need for my household. The old one stopped working and my family has been managing without one since the order was placed. Tracking has not updated in over a week. Please either arrange delivery as soon as possible or process a refund. Thank you.","Issue Type: delivery delay  
+Order ID: SNX-5591  
+Product: GE chest freezer  
+Customer Request: Arrange delivery or process a refund  
+Summary: The customer is experiencing a delivery delay for their GE chest freezer, which has not arrived in almost two weeks. They request either expedited delivery or a refund due to the lack of updates on tracking.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-5591 for the GE chest freezer. I sincerely apologize for the inconvenience caused by the delay in delivery, especially considering your need for the appliance. We understand how important it is for you to have a functioning freezer for your household.
+
+As your order has been delayed beyond the promised delivery date, you are eligible for a full refund without the need to return the item. Please allow us 5 to 7 business days to process the refund to your original payment source. If you would prefer an expedited delivery instead, please let us know, and we will do our best to arrange that for you.
+
+Thank you for your patience and understanding. If you have any further questions or require assistance, please feel free to reach out.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+26,"Hi, just wanted to check on the status of my order SNX-9910. I placed it three days ago and the app still shows processing. No urgency, just wanted to make sure everything is moving along. Thanks.","Issue Type: delivery delay  
+Order ID: SNX-9910  
+Product: Unknown  
+Customer Request: Status update on order  
+Summary: The customer is inquiring about the status of their order SNX-9910, which has been processing for three days. They are not urgent but want to ensure that everything is progressing as expected.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-9910. We understand how important it is to keep track of your order status, and we appreciate your patience during this time.
+
+Currently, your order is still processing, and we are working diligently to ensure it is dispatched as soon as possible. If there are any delays beyond the promised delivery date, we will keep you informed and provide any applicable compensation as per our Delivery Delay Compensation Policy.
+
+If you have any further questions or need additional assistance, please don’t hesitate to let us know. 
+
+Best regards,  
+ShopNest Support Team",4,4,4
+27,"Hello, quick question - what is your standard return window for electronics? I bought a pair of headphones last week and I am thinking about returning them but wanted to confirm how many days I have before checking in store. Thanks in advance.","Issue Type: return  
+Order ID: Not provided  
+Product: headphones  
+Customer Request: information on return window  
+Summary: The customer is inquiring about the standard return window for electronics, specifically for a pair of headphones they purchased last week. They are considering returning the item and want to confirm the timeframe for doing so.","Hello,
+
+Thank you for reaching out to us! I understand that you’re considering returning your headphones and want to ensure you’re within the return window. Our standard return policy allows for a full refund or replacement within 10 days of delivery for electronics. Since you mentioned purchasing them last week, you should still have time to initiate a return.
+
+If you could please provide your Order ID, I would be happy to assist you further with the return process. If you have any other questions, feel free to ask!
+
+Best regards,  
+ShopNest Support Team",4,5,5
+28,Hi there. I received my order SNX-7823 today and everything looks great. I just noticed the invoice in the box shows a different price than what I was charged at checkout. The difference is only a couple of dollars but wanted to flag it just in case. Could someone take a look when you get a chance? No rush.,"Issue Type: other  
+Order ID: SNX-7823  
+Product: Unknown  
+Customer Request: Review the invoice discrepancy  
+Summary: The customer received their order and noticed that the invoice shows a different price than what they were charged at checkout. They are requesting a review of this discrepancy, but there is no urgency.","Hello,
+
+Thank you for reaching out to us and for bringing this invoice discrepancy to our attention. I understand how important it is to have accurate billing, and I appreciate your patience as we look into this matter. 
+
+To assist you further, I will need to review the details of your order SNX-7823. Please allow us some time to investigate the discrepancy between the invoice and the charged amount. We will get back to you with an update as soon as possible.
+
+Thank you for your understanding, and if you have any other questions in the meantime, feel free to let us know.
+
+Best regards,  
+ShopNest Support Team",4,4,3
+29,"Hey, I placed an order yesterday evening - order number SNX-6651 - and I realized this morning I entered the wrong apartment number in my delivery address. The street and zip code are correct, just the unit number is wrong. Can this be updated before it ships? Happy to provide the correct address.","Issue Type: other  
+Order ID: SNX-6651  
+Product: Unknown  
+Customer Request: Update delivery address  
+Summary: The customer has requested to update the apartment number in their delivery address for order SNX-6651 before it ships. They are willing to provide the correct address details.","Dear Customer,
+
+Thank you for reaching out to us regarding your order SNX-6651. I understand how important it is to ensure that your delivery address is correct, and I apologize for any concern this may have caused you. 
+
+We can certainly assist you with updating the apartment number in your delivery address before it ships. Please provide us with the correct apartment number at your earliest convenience, and we'll make the necessary changes right away. 
+
+Thank you for your cooperation, and we look forward to resolving this for you promptly.
+
+Best regards,  
+ShopNest Support Team",5,5,5
+30,"Hi, I was just checking whether my recent return has been received on your end. I shipped it back about four days ago using the prepaid label you sent. The tracking shows it was delivered to your warehouse two days ago. Just wanted to confirm the refund is being processed. Order was SNX-4430. Thanks.","Issue Type: return  
+Order ID: SNX-4430  
+Product: Unknown  
+Customer Request: Confirmation of return receipt and refund processing  
+Summary: The customer is inquiring about the status of their return for order SNX-4430, which was delivered to the warehouse two days ago. They would like confirmation that the refund is being processed.","Dear Customer,
+
+Thank you for reaching out to us regarding your return for order SNX-4430. I understand how important it is for you to confirm the status of your refund, and I appreciate your patience during this process. 
+
+Since your return was delivered to our warehouse two days ago, I can confirm that your refund is being processed. You can expect the refund to be completed within 5 to 7 business days after we verify the return. 
+
+If you have any further questions or need assistance, please feel free to ask. 
+
+Best regards,  
+ShopNest Support Team",5,5,5

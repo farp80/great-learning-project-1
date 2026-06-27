@@ -3,3 +3,7 @@
 *.pyc
 *.pyo
 *.pyd
+.env
+.env.*
+config.json
+.json
